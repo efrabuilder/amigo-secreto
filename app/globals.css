@@ -1,0 +1,12 @@
+:root { --fondo:#12463f; --papel:#fbfdf9; --tinta:#14302c; --guayaba:#ff6f7d } /* colores */
+* { box-sizing:border-box } /* medidas predecibles */
+body { margin:0; background:var(--fondo); color:var(--tinta); font-family:"Bricolage Grotesque",system-ui,sans-serif } /* base */
+main { max-width:34rem; margin:2rem auto; padding:1.5rem; background:var(--papel); border-radius:2.5rem 2.5rem .5rem .5rem } /* forma de etiqueta */
+main::before { content:""; display:block; width:1.2rem; height:1.2rem; margin:0 auto; border-radius:50%; background:var(--fondo) } /* agujero de la etiqueta */
+h1 { font-size:2.2rem; text-align:center } /* título */
+input, button { font:inherit; width:100%; padding:.7rem; margin:.25rem 0; border-radius:.5rem; border:1px solid #9bb5ae } /* campos */
+button { background:var(--guayaba); border:0; font-weight:700; cursor:pointer } /* botón principal */
+button.suave { background:#e3eee9; font-weight:400 } /* botón secundario */
+button:disabled { opacity:.5 } /* ocupado */
+fieldset { border:0; border-bottom:2px dashed #9bb5ae; padding:.5rem 0; margin:0 } /* separa personas */
+a { color:var(--tinta); font-weight:700 } /* enlaces */
